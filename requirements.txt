@@ -1,0 +1,9 @@
+Debes de tener instalado la libreria: 
+matplotlib
+Paso 1: Abre la terminal en la carpeta del proyecto:
+-Ejemplo
+C:\Users\user>
+Paso 2: Ejecuta este comando para instalar matplotlib:
+C:\Users\user>python -m pip install matplotlib
+Paso 3: Ejecutar:
+python main.py
